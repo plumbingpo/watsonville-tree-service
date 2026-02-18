@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://watsonvilletreeservices.com/sitemap.xml
